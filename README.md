@@ -5,7 +5,9 @@ MA in International Affairs, John Cabot University, Rome.
 
 I build datasets, statistical models and maps to study Italian politics and public policy. I work mainly in R and Excel.
 
-[LinkedIn](https://www.linkedin.com/in/federicoespositoir/) · [GitHub](https://github.com/federicoespositoir) · [Portfolio as PDF](Federico-Esposito-Research-Portfolio.pdf)
+**[Research Portfolio (PDF, 2 pages)](Federico-Esposito-Research-Portfolio.pdf)** · [LinkedIn](https://www.linkedin.com/in/federicoespositoir/) · [GitHub](https://github.com/federicoespositoir)
+
+<a href="Federico-Esposito-Research-Portfolio.pdf"><img src="portfolio-preview.png" width="260" alt="First page of the Research Portfolio" style="border:1px solid #d0d7de;border-radius:4px"></a>
 
 ## Projects
 
